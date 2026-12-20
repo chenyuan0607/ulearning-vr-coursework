@@ -1,0 +1,23 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.venv/
+.venv/
+
+# Generated assets & scratch files
+output/
+tmp/
+*.mp3
+*.wav
+*.aiff
+cover.jpg
+cover.html
+cover_raw.png
+script_plan.json
+!examples/script_plan.example.json
